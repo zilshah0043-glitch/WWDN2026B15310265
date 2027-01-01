@@ -27,4 +27,4 @@ The project uses fictional data and browser localStorage. PDF page counts are si
 ## Commit to GitHub
 Upload index.html, style.css, script.js and README.md into a repository, then commit. Enable GitHub Pages from the repository's Settings > Pages if a hosted link is needed.
 
-Prepared as an educational prototype with AI assistance.
+Educational frontend prototype for Web Designing Workshop.
