@@ -9,5 +9,6 @@ This repository consolidates three original repositories, preserving their origi
 | [assignments](assignments/) | HTML assignments 1–18 and index |
 | [experiments](experiments/) | Web designing experiments 1–10 |
 | [practical1.html](practical1.html/) | Famous monument practical, including its image |
+| [Project](Project/) | BatchPrint — university group-buying print service |
 
 Open [index.html](index.html) for the project directory. The original repository files are unchanged.
