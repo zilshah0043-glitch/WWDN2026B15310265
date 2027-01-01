@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="BatchPrint – campus group printing prototype">
+    <title>Pool details | BatchPrint</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="topbar">
+      <div class="nav-wrap">
+        <a class="brand" href="index.html">
+          <span class="brand-icon" aria-hidden="true">B</span>batch<span>print.</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a class="nav-link " href="index.html">Explore pools</a>
+          <a class="nav-link " href="my-prints.html">My prints</a>
+          <a class="nav-link " href="admin.html">Print shop</a>
+          <a class="nav-link " href="about.html">About</a>
+        </nav>
+        <a class="btn primary nav-cta" href="create.html">+ Start a pool</a>
+      </div>
+    </header>
+    <main id="main">
+      <a class="btn ghost back" href="index.html#pools">‹ All pools</a>
+      <div class="callout">Illustrative pool details. Select a tier to simulate a price drop, not a real order.</div>
+      <section class="pool-detail" id="cs101">
+        <div class="page-title">
+          <div>
+            <span class="tag">CS101</span>
+            <h1 style="margin-top:9px">Data Structures Study Notes</h1>
+            <p>ABES Engineering College · 120 pages · Black &amp; White · Double-sided · Spiral binding</p>
+          </div>
+          <span class="pill amber">Sample: 04h 22m left</span>
+        </div>
+        <div class="two-col">
+          <div class="stack">
+            <section class="panel">
+              <h2>Price tier simulator</h2>
+              <p class="muted">Choose a discount tier below to preview the sample price and savings. CSS only.</p>
+              <div class="tier-sim">
+                <input type="radio" name="tier-cs101" id="cs101-t0" class="tier-radio t0">
+                <input type="radio" name="tier-cs101" id="cs101-t1" class="tier-radio t1">
+                <input type="radio" name="tier-cs101" id="cs101-t2" class="tier-radio t2" checked>
+                <input type="radio" name="tier-cs101" id="cs101-t3" class="tier-radio t3">
+                <div class="tier-list">
+                  <label class="tier tier-label label-0" for="cs101-t0">
+                    <span class="tier-index">1</span>
+                    <span>
+                      <strong>Starter · 1–10 students</strong>
+                      <small>0% off</small>
+                    </span>
+                    <strong>₹2.00/pg</strong>
+                  </label>
+                  <label class="tier tier-label label-1" for="cs101-t1">
+                    <span class="tier-index">2</span>
+                    <span>
+                      <strong>Team · 11–30 students</strong>
+                      <small>25% off</small>
+                    </span>
+                    <strong>₹1.50/pg</strong>
+                  </label>
+                  <label class="tier tier-label label-2" for="cs101-t2">
+                    <span class="tier-index">3</span>
+                    <span>
+                      <strong>Batch · 31–75 students</strong>
+                      <small>45% off</small>
+                    </span>
+                    <strong>₹1.10/pg</strong>
+                  </label>
+                  <label class="tier tier-label label-3" for="cs101-t3">
+                    <span class="tier-index">4</span>
+                    <span>
+                      <strong>Mega batch · 76+ students</strong>
+                      <small>60% off</small>
+                    </span>
+                    <strong>₹0.80/pg</strong>
+                  </label>
+                </div>
+                <div class="tier-outcomes">
+                  <div class="tier-result result-0">
+                    <div class="detail-price">₹2.00<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="8" aria-valuemax="11">
+                      <div class="progress-fill" style="width:72.7%"></div>
+                    </div>
+                    <div class="progress-text">8/11 students joined · 3 more to ₹1.50/page</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹270.00</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹0.00</strong>
+                    </div>
+                    <span class="pill green">0% sample discount</span>
+                  </div>
+                  <div class="tier-result result-1">
+                    <div class="detail-price">₹1.50<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="29" aria-valuemax="31">
+                      <div class="progress-fill" style="width:93.5%"></div>
+                    </div>
+                    <div class="progress-text">29/31 students joined · 2 more to ₹1.10/page</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹210.00</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹0.00</strong>
+                    </div>
+                    <span class="pill green">25% sample discount</span>
+                  </div>
+                  <div class="tier-result result-2">
+                    <div class="detail-price">₹1.10<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="74" aria-valuemax="76">
+                      <div class="progress-fill" style="width:97.4%"></div>
+                    </div>
+                    <div class="progress-text">74/76 students joined · 2 more to ₹0.80/page</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹162.00</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹0.00</strong>
+                    </div>
+                    <span class="pill green">45% sample discount</span>
+                  </div>
+                  <div class="tier-result result-3">
+                    <div class="detail-price">₹0.80<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="76" aria-valuemax="76">
+                      <div class="progress-fill" style="width:100.0%"></div>
+                    </div>
+                    <div class="progress-text">76 students joined · Mega discount unlocked!</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹126.00</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹36.00</strong>
+                    </div>
+                    <span class="pill green">60% sample discount</span>
+                  </div>
+                </div>
+              </div>
+              <div class="actions" style="margin-top:16px">
+                <a class="btn share" href="https://wa.me/?text=BatchPrint%20demo%3A%20Data%20Structures%20Study%20Notes%20%28CS101%29%2C%20120%20pages.%20Join%20the%20campus%20print%20collective%21%20https%3A//github.com/zilshah0043-glitch/WWDN2026B15310265/tree/main/Project" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a class="btn secondary" href="index.html#pools">All pools</a>
+              </div>
+            </section>
+            <section class="panel">
+              <h2>Group buying guarantee</h2>
+              <p>This concept refunds the price difference if a cheaper tier unlocks before closing. In this prototype all prices and refunds are predetermined examples.</p>
+            </section>
+          </div>
+          <aside class="panel">
+            <h2>Checkout preview</h2>
+            <div class="summary-row">
+              <span>120 pages</span>
+              <strong>₹132.00</strong>
+            </div>
+            <div class="summary-row">
+              <span>Spiral binding</span>
+              <strong>₹30.00</strong>
+            </div>
+            <div class="summary-row summary-total">
+              <span>Sample total</span>
+              <strong>₹162.00</strong>
+            </div>
+            <div class="field">
+              <label for="cs101-hub">Pickup point</label>
+              <select id="cs101-hub">
+                <option>Main Library Gate</option>
+                <option>Main Library Gate</option>
+                <option>North Hostel Canteen</option>
+                <option>Student Union Office</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="cs101-slot">Pickup slot</label>
+              <select id="cs101-slot">
+                <option>10 AM – 12 PM</option>
+                <option>12 PM – 2 PM</option>
+                <option>4 PM – 6 PM</option>
+              </select>
+            </div>
+            <div class="callout">No real order or payment is submitted.</div>
+            <a class="btn primary" style="width:100%" href="my-prints.html">Preview my prints</a>
+          </aside>
+        </div>
+      </section>
+      <section class="pool-detail" id="math102">
+        <div class="page-title">
+          <div>
+            <span class="tag">AS102</span>
+            <h1 style="margin-top:9px">Linear Algebra PYQ Pack</h1>
+            <p>ABES Engineering College · 84 pages · Black &amp; White · Double-sided · Staple</p>
+          </div>
+          <span class="pill amber">Sample: 02h 43m left</span>
+        </div>
+        <div class="two-col">
+          <div class="stack">
+            <section class="panel">
+              <h2>Price tier simulator</h2>
+              <p class="muted">Choose a discount tier below to preview the sample price and savings. CSS only.</p>
+              <div class="tier-sim">
+                <input type="radio" name="tier-math102" id="math102-t0" class="tier-radio t0">
+                <input type="radio" name="tier-math102" id="math102-t1" class="tier-radio t1" checked>
+                <input type="radio" name="tier-math102" id="math102-t2" class="tier-radio t2">
+                <input type="radio" name="tier-math102" id="math102-t3" class="tier-radio t3">
+                <div class="tier-list">
+                  <label class="tier tier-label label-0" for="math102-t0">
+                    <span class="tier-index">1</span>
+                    <span>
+                      <strong>Starter · 1–10 students</strong>
+                      <small>0% off</small>
+                    </span>
+                    <strong>₹1.60/pg</strong>
+                  </label>
+                  <label class="tier tier-label label-1" for="math102-t1">
+                    <span class="tier-index">2</span>
+                    <span>
+                      <strong>Team · 11–30 students</strong>
+                      <small>25% off</small>
+                    </span>
+                    <strong>₹1.20/pg</strong>
+                  </label>
+                  <label class="tier tier-label label-2" for="math102-t2">
+                    <span class="tier-index">3</span>
+                    <span>
+                      <strong>Batch · 31–75 students</strong>
+                      <small>45% off</small>
+                    </span>
+                    <strong>₹0.88/pg</strong>
+                  </label>
+                  <label class="tier tier-label label-3" for="math102-t3">
+                    <span class="tier-index">4</span>
+                    <span>
+                      <strong>Mega batch · 76+ students</strong>
+                      <small>60% off</small>
+                    </span>
+                    <strong>₹0.64/pg</strong>
+                  </label>
+                </div>
+                <div class="tier-outcomes">
+                  <div class="tier-result result-0">
+                    <div class="detail-price">₹1.60<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="8" aria-valuemax="11">
+                      <div class="progress-fill" style="width:72.7%"></div>
+                    </div>
+                    <div class="progress-text">8/11 students joined · 3 more to ₹1.20/page</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹139.40</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹0.00</strong>
+                    </div>
+                    <span class="pill green">0% sample discount</span>
+                  </div>
+                  <div class="tier-result result-1">
+                    <div class="detail-price">₹1.20<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="29" aria-valuemax="31">
+                      <div class="progress-fill" style="width:93.5%"></div>
+                    </div>
+                    <div class="progress-text">29/31 students joined · 2 more to ₹0.88/page</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹105.80</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹0.00</strong>
+                    </div>
+                    <span class="pill green">25% sample discount</span>
+                  </div>
+                  <div class="tier-result result-2">
+                    <div class="detail-price">₹0.88<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="74" aria-valuemax="76">
+                      <div class="progress-fill" style="width:97.4%"></div>
+                    </div>
+                    <div class="progress-text">74/76 students joined · 2 more to ₹0.64/page</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹78.92</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹26.88</strong>
+                    </div>
+                    <span class="pill green">45% sample discount</span>
+                  </div>
+                  <div class="tier-result result-3">
+                    <div class="detail-price">₹0.64<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="76" aria-valuemax="76">
+                      <div class="progress-fill" style="width:100.0%"></div>
+                    </div>
+                    <div class="progress-text">76 students joined · Mega discount unlocked!</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹58.76</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹47.04</strong>
+                    </div>
+                    <span class="pill green">60% sample discount</span>
+                  </div>
+                </div>
+              </div>
+              <div class="actions" style="margin-top:16px">
+                <a class="btn share" href="https://wa.me/?text=BatchPrint%20demo%3A%20Linear%20Algebra%20PYQ%20Pack%20%28AS102%29%2C%2084%20pages.%20Join%20the%20campus%20print%20collective%21%20https%3A//github.com/zilshah0043-glitch/WWDN2026B15310265/tree/main/Project" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a class="btn secondary" href="index.html#pools">All pools</a>
+              </div>
+            </section>
+            <section class="panel">
+              <h2>Group buying guarantee</h2>
+              <p>This concept refunds the price difference if a cheaper tier unlocks before closing. In this prototype all prices and refunds are predetermined examples.</p>
+            </section>
+          </div>
+          <aside class="panel">
+            <h2>Checkout preview</h2>
+            <div class="summary-row">
+              <span>84 pages</span>
+              <strong>₹100.80</strong>
+            </div>
+            <div class="summary-row">
+              <span>Staple</span>
+              <strong>₹5.00</strong>
+            </div>
+            <div class="summary-row summary-total">
+              <span>Sample total</span>
+              <strong>₹105.80</strong>
+            </div>
+            <div class="field">
+              <label for="math102-hub">Pickup point</label>
+              <select id="math102-hub">
+                <option>North Hostel Canteen</option>
+                <option>Main Library Gate</option>
+                <option>North Hostel Canteen</option>
+                <option>Student Union Office</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="math102-slot">Pickup slot</label>
+              <select id="math102-slot">
+                <option>10 AM – 12 PM</option>
+                <option>12 PM – 2 PM</option>
+                <option>4 PM – 6 PM</option>
+              </select>
+            </div>
+            <div class="callout">No real order or payment is submitted.</div>
+            <a class="btn primary" style="width:100%" href="my-prints.html">Preview my prints</a>
+          </aside>
+        </div>
+      </section>
+      <section class="pool-detail" id="phy151">
+        <div class="page-title">
+          <div>
+            <span class="tag">AS151</span>
+            <h1 style="margin-top:9px">Applied Physics Lab Manual</h1>
+            <p>ABES Engineering College · 56 pages · Black &amp; White · Single-sided · Spiral binding</p>
+          </div>
+          <span class="pill amber">Sample: 07h 09m left</span>
+        </div>
+        <div class="two-col">
+          <div class="stack">
+            <section class="panel">
+              <h2>Price tier simulator</h2>
+              <p class="muted">Choose a discount tier below to preview the sample price and savings. CSS only.</p>
+              <div class="tier-sim">
+                <input type="radio" name="tier-phy151" id="phy151-t0" class="tier-radio t0">
+                <input type="radio" name="tier-phy151" id="phy151-t1" class="tier-radio t1">
+                <input type="radio" name="tier-phy151" id="phy151-t2" class="tier-radio t2" checked>
+                <input type="radio" name="tier-phy151" id="phy151-t3" class="tier-radio t3">
+                <div class="tier-list">
+                  <label class="tier tier-label label-0" for="phy151-t0">
+                    <span class="tier-index">1</span>
+                    <span>
+                      <strong>Starter · 1–10 students</strong>
+                      <small>0% off</small>
+                    </span>
+                    <strong>₹2.00/pg</strong>
+                  </label>
+                  <label class="tier tier-label label-1" for="phy151-t1">
+                    <span class="tier-index">2</span>
+                    <span>
+                      <strong>Team · 11–30 students</strong>
+                      <small>25% off</small>
+                    </span>
+                    <strong>₹1.50/pg</strong>
+                  </label>
+                  <label class="tier tier-label label-2" for="phy151-t2">
+                    <span class="tier-index">3</span>
+                    <span>
+                      <strong>Batch · 31–75 students</strong>
+                      <small>45% off</small>
+                    </span>
+                    <strong>₹1.10/pg</strong>
+                  </label>
+                  <label class="tier tier-label label-3" for="phy151-t3">
+                    <span class="tier-index">4</span>
+                    <span>
+                      <strong>Mega batch · 76+ students</strong>
+                      <small>60% off</small>
+                    </span>
+                    <strong>₹0.80/pg</strong>
+                  </label>
+                </div>
+                <div class="tier-outcomes">
+                  <div class="tier-result result-0">
+                    <div class="detail-price">₹2.00<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="8" aria-valuemax="11">
+                      <div class="progress-fill" style="width:72.7%"></div>
+                    </div>
+                    <div class="progress-text">8/11 students joined · 3 more to ₹1.50/page</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹142.00</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹0.00</strong>
+                    </div>
+                    <span class="pill green">0% sample discount</span>
+                  </div>
+                  <div class="tier-result result-1">
+                    <div class="detail-price">₹1.50<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="29" aria-valuemax="31">
+                      <div class="progress-fill" style="width:93.5%"></div>
+                    </div>
+                    <div class="progress-text">29/31 students joined · 2 more to ₹1.10/page</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹114.00</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹0.00</strong>
+                    </div>
+                    <span class="pill green">25% sample discount</span>
+                  </div>
+                  <div class="tier-result result-2">
+                    <div class="detail-price">₹1.10<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="74" aria-valuemax="76">
+                      <div class="progress-fill" style="width:97.4%"></div>
+                    </div>
+                    <div class="progress-text">74/76 students joined · 2 more to ₹0.80/page</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹91.60</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹0.00</strong>
+                    </div>
+                    <span class="pill green">45% sample discount</span>
+                  </div>
+                  <div class="tier-result result-3">
+                    <div class="detail-price">₹0.80<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="76" aria-valuemax="76">
+                      <div class="progress-fill" style="width:100.0%"></div>
+                    </div>
+                    <div class="progress-text">76 students joined · Mega discount unlocked!</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹74.80</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹16.80</strong>
+                    </div>
+                    <span class="pill green">60% sample discount</span>
+                  </div>
+                </div>
+              </div>
+              <div class="actions" style="margin-top:16px">
+                <a class="btn share" href="https://wa.me/?text=BatchPrint%20demo%3A%20Applied%20Physics%20Lab%20Manual%20%28AS151%29%2C%2056%20pages.%20Join%20the%20campus%20print%20collective%21%20https%3A//github.com/zilshah0043-glitch/WWDN2026B15310265/tree/main/Project" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a class="btn secondary" href="index.html#pools">All pools</a>
+              </div>
+            </section>
+            <section class="panel">
+              <h2>Group buying guarantee</h2>
+              <p>This concept refunds the price difference if a cheaper tier unlocks before closing. In this prototype all prices and refunds are predetermined examples.</p>
+            </section>
+          </div>
+          <aside class="panel">
+            <h2>Checkout preview</h2>
+            <div class="summary-row">
+              <span>56 pages</span>
+              <strong>₹61.60</strong>
+            </div>
+            <div class="summary-row">
+              <span>Spiral binding</span>
+              <strong>₹30.00</strong>
+            </div>
+            <div class="summary-row summary-total">
+              <span>Sample total</span>
+              <strong>₹91.60</strong>
+            </div>
+            <div class="field">
+              <label for="phy151-hub">Pickup point</label>
+              <select id="phy151-hub">
+                <option>Student Union Office</option>
+                <option>Main Library Gate</option>
+                <option>North Hostel Canteen</option>
+                <option>Student Union Office</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="phy151-slot">Pickup slot</label>
+              <select id="phy151-slot">
+                <option>10 AM – 12 PM</option>
+                <option>12 PM – 2 PM</option>
+                <option>4 PM – 6 PM</option>
+              </select>
+            </div>
+            <div class="callout">No real order or payment is submitted.</div>
+            <a class="btn primary" style="width:100%" href="my-prints.html">Preview my prints</a>
+          </aside>
+        </div>
+      </section>
+      <section class="pool-detail" id="ai101">
+        <div class="page-title">
+          <div>
+            <span class="tag">AI101</span>
+            <h1 style="margin-top:9px">Essentials of AI Revision Guide</h1>
+            <p>ABES Engineering College · 96 pages · Black &amp; White · Double-sided · Loose sheets</p>
+          </div>
+          <span class="pill amber">Sample: 10h 15m left</span>
+        </div>
+        <div class="two-col">
+          <div class="stack">
+            <section class="panel">
+              <h2>Price tier simulator</h2>
+              <p class="muted">Choose a discount tier below to preview the sample price and savings. CSS only.</p>
+              <div class="tier-sim">
+                <input type="radio" name="tier-ai101" id="ai101-t0" class="tier-radio t0" checked>
+                <input type="radio" name="tier-ai101" id="ai101-t1" class="tier-radio t1">
+                <input type="radio" name="tier-ai101" id="ai101-t2" class="tier-radio t2">
+                <input type="radio" name="tier-ai101" id="ai101-t3" class="tier-radio t3">
+                <div class="tier-list">
+                  <label class="tier tier-label label-0" for="ai101-t0">
+                    <span class="tier-index">1</span>
+                    <span>
+                      <strong>Starter · 1–10 students</strong>
+                      <small>0% off</small>
+                    </span>
+                    <strong>₹1.80/pg</strong>
+                  </label>
+                  <label class="tier tier-label label-1" for="ai101-t1">
+                    <span class="tier-index">2</span>
+                    <span>
+                      <strong>Team · 11–30 students</strong>
+                      <small>25% off</small>
+                    </span>
+                    <strong>₹1.35/pg</strong>
+                  </label>
+                  <label class="tier tier-label label-2" for="ai101-t2">
+                    <span class="tier-index">3</span>
+                    <span>
+                      <strong>Batch · 31–75 students</strong>
+                      <small>45% off</small>
+                    </span>
+                    <strong>₹0.99/pg</strong>
+                  </label>
+                  <label class="tier tier-label label-3" for="ai101-t3">
+                    <span class="tier-index">4</span>
+                    <span>
+                      <strong>Mega batch · 76+ students</strong>
+                      <small>60% off</small>
+                    </span>
+                    <strong>₹0.72/pg</strong>
+                  </label>
+                </div>
+                <div class="tier-outcomes">
+                  <div class="tier-result result-0">
+                    <div class="detail-price">₹1.80<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="8" aria-valuemax="11">
+                      <div class="progress-fill" style="width:72.7%"></div>
+                    </div>
+                    <div class="progress-text">8/11 students joined · 3 more to ₹1.35/page</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹172.80</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹0.00</strong>
+                    </div>
+                    <span class="pill green">0% sample discount</span>
+                  </div>
+                  <div class="tier-result result-1">
+                    <div class="detail-price">₹1.35<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="29" aria-valuemax="31">
+                      <div class="progress-fill" style="width:93.5%"></div>
+                    </div>
+                    <div class="progress-text">29/31 students joined · 2 more to ₹0.99/page</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹129.60</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹43.20</strong>
+                    </div>
+                    <span class="pill green">25% sample discount</span>
+                  </div>
+                  <div class="tier-result result-2">
+                    <div class="detail-price">₹0.99<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="74" aria-valuemax="76">
+                      <div class="progress-fill" style="width:97.4%"></div>
+                    </div>
+                    <div class="progress-text">74/76 students joined · 2 more to ₹0.72/page</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹95.04</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹77.76</strong>
+                    </div>
+                    <span class="pill green">45% sample discount</span>
+                  </div>
+                  <div class="tier-result result-3">
+                    <div class="detail-price">₹0.72<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="76" aria-valuemax="76">
+                      <div class="progress-fill" style="width:100.0%"></div>
+                    </div>
+                    <div class="progress-text">76 students joined · Mega discount unlocked!</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹69.12</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹103.68</strong>
+                    </div>
+                    <span class="pill green">60% sample discount</span>
+                  </div>
+                </div>
+              </div>
+              <div class="actions" style="margin-top:16px">
+                <a class="btn share" href="https://wa.me/?text=BatchPrint%20demo%3A%20Essentials%20of%20AI%20Revision%20Guide%20%28AI101%29%2C%2096%20pages.%20Join%20the%20campus%20print%20collective%21%20https%3A//github.com/zilshah0043-glitch/WWDN2026B15310265/tree/main/Project" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a class="btn secondary" href="index.html#pools">All pools</a>
+              </div>
+            </section>
+            <section class="panel">
+              <h2>Group buying guarantee</h2>
+              <p>This concept refunds the price difference if a cheaper tier unlocks before closing. In this prototype all prices and refunds are predetermined examples.</p>
+            </section>
+          </div>
+          <aside class="panel">
+            <h2>Checkout preview</h2>
+            <div class="summary-row">
+              <span>96 pages</span>
+              <strong>₹172.80</strong>
+            </div>
+            <div class="summary-row">
+              <span>Loose sheets</span>
+              <strong>₹0.00</strong>
+            </div>
+            <div class="summary-row summary-total">
+              <span>Sample total</span>
+              <strong>₹172.80</strong>
+            </div>
+            <div class="field">
+              <label for="ai101-hub">Pickup point</label>
+              <select id="ai101-hub">
+                <option>Main Library Gate</option>
+                <option>Main Library Gate</option>
+                <option>North Hostel Canteen</option>
+                <option>Student Union Office</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ai101-slot">Pickup slot</label>
+              <select id="ai101-slot">
+                <option>10 AM – 12 PM</option>
+                <option>12 PM – 2 PM</option>
+                <option>4 PM – 6 PM</option>
+              </select>
+            </div>
+            <div class="callout">No real order or payment is submitted.</div>
+            <a class="btn primary" style="width:100%" href="my-prints.html">Preview my prints</a>
+          </aside>
+        </div>
+      </section>
+      <section class="pool-detail" id="ee101">
+        <div class="page-title">
+          <div>
+            <span class="tag">EL101</span>
+            <h1 style="margin-top:9px">Electrical Engineering Diagrams</h1>
+            <p>AKTU Lucknow · 48 pages · Color · Single-sided · Soft cover</p>
+          </div>
+          <span class="pill amber">Sample: 16h 30m left</span>
+        </div>
+        <div class="two-col">
+          <div class="stack">
+            <section class="panel">
+              <h2>Price tier simulator</h2>
+              <p class="muted">Choose a discount tier below to preview the sample price and savings. CSS only.</p>
+              <div class="tier-sim">
+                <input type="radio" name="tier-ee101" id="ee101-t0" class="tier-radio t0">
+                <input type="radio" name="tier-ee101" id="ee101-t1" class="tier-radio t1">
+                <input type="radio" name="tier-ee101" id="ee101-t2" class="tier-radio t2">
+                <input type="radio" name="tier-ee101" id="ee101-t3" class="tier-radio t3" checked>
+                <div class="tier-list">
+                  <label class="tier tier-label label-0" for="ee101-t0">
+                    <span class="tier-index">1</span>
+                    <span>
+                      <strong>Starter · 1–10 students</strong>
+                      <small>0% off</small>
+                    </span>
+                    <strong>₹5.00/pg</strong>
+                  </label>
+                  <label class="tier tier-label label-1" for="ee101-t1">
+                    <span class="tier-index">2</span>
+                    <span>
+                      <strong>Team · 11–30 students</strong>
+                      <small>25% off</small>
+                    </span>
+                    <strong>₹3.75/pg</strong>
+                  </label>
+                  <label class="tier tier-label label-2" for="ee101-t2">
+                    <span class="tier-index">3</span>
+                    <span>
+                      <strong>Batch · 31–75 students</strong>
+                      <small>45% off</small>
+                    </span>
+                    <strong>₹2.75/pg</strong>
+                  </label>
+                  <label class="tier tier-label label-3" for="ee101-t3">
+                    <span class="tier-index">4</span>
+                    <span>
+                      <strong>Mega batch · 76+ students</strong>
+                      <small>60% off</small>
+                    </span>
+                    <strong>₹2.00/pg</strong>
+                  </label>
+                </div>
+                <div class="tier-outcomes">
+                  <div class="tier-result result-0">
+                    <div class="detail-price">₹5.00<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="8" aria-valuemax="11">
+                      <div class="progress-fill" style="width:72.7%"></div>
+                    </div>
+                    <div class="progress-text">8/11 students joined · 3 more to ₹3.75/page</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹285.00</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹0.00</strong>
+                    </div>
+                    <span class="pill green">0% sample discount</span>
+                  </div>
+                  <div class="tier-result result-1">
+                    <div class="detail-price">₹3.75<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="29" aria-valuemax="31">
+                      <div class="progress-fill" style="width:93.5%"></div>
+                    </div>
+                    <div class="progress-text">29/31 students joined · 2 more to ₹2.75/page</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹225.00</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹0.00</strong>
+                    </div>
+                    <span class="pill green">25% sample discount</span>
+                  </div>
+                  <div class="tier-result result-2">
+                    <div class="detail-price">₹2.75<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="74" aria-valuemax="76">
+                      <div class="progress-fill" style="width:97.4%"></div>
+                    </div>
+                    <div class="progress-text">74/76 students joined · 2 more to ₹2.00/page</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹177.00</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹0.00</strong>
+                    </div>
+                    <span class="pill green">45% sample discount</span>
+                  </div>
+                  <div class="tier-result result-3">
+                    <div class="detail-price">₹2.00<small>/page</small>
+                    </div>
+                    <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="76" aria-valuemax="76">
+                      <div class="progress-fill" style="width:100.0%"></div>
+                    </div>
+                    <div class="progress-text">76 students joined · Mega discount unlocked!</div>
+                    <div class="summary-row">
+                      <span>Prints + binding</span>
+                      <strong>₹141.00</strong>
+                    </div>
+                    <div class="summary-row">
+                      <span>Illustrative refund from current price</span>
+                      <strong class="discount">₹0.00</strong>
+                    </div>
+                    <span class="pill green">60% sample discount</span>
+                  </div>
+                </div>
+              </div>
+              <div class="actions" style="margin-top:16px">
+                <a class="btn share" href="https://wa.me/?text=BatchPrint%20demo%3A%20Electrical%20Engineering%20Diagrams%20%28EL101%29%2C%2048%20pages.%20Join%20the%20campus%20print%20collective%21%20https%3A//github.com/zilshah0043-glitch/WWDN2026B15310265/tree/main/Project" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a class="btn secondary" href="index.html#pools">All pools</a>
+              </div>
+            </section>
+            <section class="panel">
+              <h2>Group buying guarantee</h2>
+              <p>This concept refunds the price difference if a cheaper tier unlocks before closing. In this prototype all prices and refunds are predetermined examples.</p>
+            </section>
+          </div>
+          <aside class="panel">
+            <h2>Checkout preview</h2>
+            <div class="summary-row">
+              <span>48 pages</span>
+              <strong>₹96.00</strong>
+            </div>
+            <div class="summary-row">
+              <span>Soft cover</span>
+              <strong>₹45.00</strong>
+            </div>
+            <div class="summary-row summary-total">
+              <span>Sample total</span>
+              <strong>₹141.00</strong>
+            </div>
+            <div class="field">
+              <label for="ee101-hub">Pickup point</label>
+              <select id="ee101-hub">
+                <option>North Hostel Canteen</option>
+                <option>Main Library Gate</option>
+                <option>North Hostel Canteen</option>
+                <option>Student Union Office</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ee101-slot">Pickup slot</label>
+              <select id="ee101-slot">
+                <option>10 AM – 12 PM</option>
+                <option>12 PM – 2 PM</option>
+                <option>4 PM – 6 PM</option>
+              </select>
+            </div>
+            <div class="callout">No real order or payment is submitted.</div>
+            <a class="btn primary" style="width:100%" href="my-prints.html">Preview my prints</a>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-inner">
+        <div>
+          <strong>batchprint.</strong>
+          <p>More students. Lower prices. Less waste.</p>
+        </div>
+        <p>Web Designing Workshop · Shahjil Shakeel<br>
+          <span>HTML &amp; CSS prototype · No live payments or printing.</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,30 +1,301 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="BatchPrint — student group buying for affordable campus printing.">
-  <title>BatchPrint | Print together. Pay less.</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="topbar">
-    <div class="nav-wrap">
-      <button class="brand" type="button" data-nav="home"><span class="brand-icon" aria-hidden="true">B</span> batch<span>print.</span></button>
-      <nav aria-label="Main navigation">
-        <button data-nav="home" class="nav-link active">Explore pools</button>
-        <button data-nav="mine" class="nav-link">My prints</button>
-        <button data-nav="admin" class="nav-link">Print shop</button>
-        <button data-nav="about" class="nav-link">About</button>
-      </nav>
-      <button class="btn primary nav-cta" data-nav="create">+ Start a pool</button>
-    </div>
-  </header>
-  <main id="main" tabindex="-1"></main>
-  <footer><div class="footer-inner"><div><strong>batchprint.</strong><p>More students. Lower prices. Less waste.</p></div><p>Web Designing Workshop · Shahjil Shakeel<br><span>College project · Payment and fulfillment are simulated.</span></p></div></footer>
-  <div id="toast" role="status" aria-live="polite"></div>
-  <script src="script.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="BatchPrint – campus group printing prototype">
+    <title>Print together. Pay less. | BatchPrint</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="topbar">
+      <div class="nav-wrap">
+        <a class="brand" href="index.html">
+          <span class="brand-icon" aria-hidden="true">B</span>batch<span>print.</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a class="nav-link active" href="index.html" aria-current="page">Explore pools</a>
+          <a class="nav-link " href="my-prints.html">My prints</a>
+          <a class="nav-link " href="admin.html">Print shop</a>
+          <a class="nav-link " href="about.html">About</a>
+        </nav>
+        <a class="btn primary nav-cta" href="create.html">+ Start a pool</a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">The campus print collective</p>
+          <h1>Print together.<br>
+            <span>Pay less.</span>
+          </h1>
+          <p>Unlock bulk discounts with your batchmates. Join a print pool, invite friends and see how the price per page falls as participation grows.</p>
+          <label class="campus-label" for="campus">Choose your campus (sample selector)</label>
+          <select id="campus">
+            <option>ABES Engineering College</option>
+            <option>AKTU Lucknow</option>
+            <option>Delhi University</option>
+          </select>
+          <div class="hero-controls">
+            <a class="btn primary" href="#pools">Join an active print pool</a>
+            <a class="btn secondary" href="create.html">Start a new print pool</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="live">
+            <span class="pill green">● Sample batch deal</span>
+            <span class="small muted">Up to 60% off</span>
+          </div>
+          <div class="hero-price">₹1.10 <small>/page</small>
+          </div>
+          <p class="strike">₹2.00 regular price</p>
+          <h3 style="margin-top:15px">Applied Physics Lab Manual</h3>
+          <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="74" aria-valuemax="76">
+            <div class="progress-fill" style="width:97.4%"></div>
+          </div>
+          <div class="progress-text">74/76 students joined · 2 more to ₹0.80/page</div>
+          <div class="hero-grid">
+            <div>
+              <strong>74</strong>
+              <span class="small muted">Students joined</span>
+            </div>
+            <div>
+              <strong>60%</strong>
+              <span class="small muted">Maximum discount</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="stats">
+        <div class="stat">
+          <div class="stat-icon">₹</div>
+          <div>
+            <strong>Up to 60% lower</strong>
+            <span>Group buying savings</span>
+          </div>
+        </div>
+        <div class="stat">
+          <div class="stat-icon">#</div>
+          <div>
+            <strong>5 sample pools</strong>
+            <span>Across demo campuses</span>
+          </div>
+        </div>
+        <div class="stat">
+          <div class="stat-icon">✓</div>
+          <div>
+            <strong>Campus pickup</strong>
+            <span>No courier fees</span>
+          </div>
+        </div>
+      </section>
+      <section id="pools">
+        <div class="section-head">
+          <div>
+            <h2>Active print pools</h2>
+            <p>Sample print orders. Select a campus filter to browse.</p>
+          </div>
+        </div>
+        <div class="campus-filter">
+          <input type="radio" name="campus" id="all" checked>
+          <input type="radio" name="campus" id="abes">
+          <input type="radio" name="campus" id="aktu">
+          <div class="filter-labels">
+            <label for="all">All campuses</label>
+            <label for="abes">ABES</label>
+            <label for="aktu">AKTU</label>
+          </div>
+          <div class="grid">
+            <article class="card pool-card abes">
+              <div class="card-top">
+                <span class="tag">CS101</span>
+                <span class="pill amber timer">Sample: 04h 22m left</span>
+              </div>
+              <div class="doc-row">
+                <span class="doc-icon">PDF</span>
+                <div>
+                  <h3>Data Structures Study Notes</h3>
+                  <p class="meta">120 pages · Black &amp; White · Spiral binding</p>
+                </div>
+              </div>
+              <p class="meta">📍 ABES Engineering College · Main Library Gate</p>
+              <div class="price-row">
+                <div>
+                  <div class="strike">₹2.00/page</div>
+                  <div class="price">₹1.10<small>/page</small>
+                  </div>
+                </div>
+                <div class="discount">45% OFF</div>
+              </div>
+              <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="38" aria-valuemax="76">
+                <div class="progress-fill" style="width:50.0%"></div>
+              </div>
+              <div class="progress-text">38/76 students joined · 38 more to ₹0.80/page</div>
+              <div class="actions">
+                <a class="btn primary" href="pools.html#cs101">Join pool</a>
+                <a class="btn share" href="https://wa.me/?text=BatchPrint%20demo%3A%20Data%20Structures%20Study%20Notes%20%28CS101%29%2C%20120%20pages.%20Join%20the%20campus%20print%20collective%21%20https%3A//github.com/zilshah0043-glitch/WWDN2026B15310265/tree/main/Project" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              </div>
+            </article>
+            <article class="card pool-card abes">
+              <div class="card-top">
+                <span class="tag">AS102</span>
+                <span class="pill amber timer">Sample: 02h 43m left</span>
+              </div>
+              <div class="doc-row">
+                <span class="doc-icon">PDF</span>
+                <div>
+                  <h3>Linear Algebra PYQ Pack</h3>
+                  <p class="meta">84 pages · Black &amp; White · Staple</p>
+                </div>
+              </div>
+              <p class="meta">📍 ABES Engineering College · North Hostel Canteen</p>
+              <div class="price-row">
+                <div>
+                  <div class="strike">₹1.60/page</div>
+                  <div class="price">₹1.20<small>/page</small>
+                  </div>
+                </div>
+                <div class="discount">25% OFF</div>
+              </div>
+              <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="29" aria-valuemax="31">
+                <div class="progress-fill" style="width:93.5%"></div>
+              </div>
+              <div class="progress-text">29/31 students joined · 2 more to ₹0.88/page</div>
+              <div class="actions">
+                <a class="btn primary" href="pools.html#math102">Join pool</a>
+                <a class="btn share" href="https://wa.me/?text=BatchPrint%20demo%3A%20Linear%20Algebra%20PYQ%20Pack%20%28AS102%29%2C%2084%20pages.%20Join%20the%20campus%20print%20collective%21%20https%3A//github.com/zilshah0043-glitch/WWDN2026B15310265/tree/main/Project" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              </div>
+            </article>
+            <article class="card pool-card abes">
+              <div class="card-top">
+                <span class="tag">AS151</span>
+                <span class="pill amber timer">Sample: 07h 09m left</span>
+              </div>
+              <div class="doc-row">
+                <span class="doc-icon">PDF</span>
+                <div>
+                  <h3>Applied Physics Lab Manual</h3>
+                  <p class="meta">56 pages · Black &amp; White · Spiral binding</p>
+                </div>
+              </div>
+              <p class="meta">📍 ABES Engineering College · Student Union Office</p>
+              <div class="price-row">
+                <div>
+                  <div class="strike">₹2.00/page</div>
+                  <div class="price">₹1.10<small>/page</small>
+                  </div>
+                </div>
+                <div class="discount">45% OFF</div>
+              </div>
+              <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="74" aria-valuemax="76">
+                <div class="progress-fill" style="width:97.4%"></div>
+              </div>
+              <div class="progress-text">74/76 students joined · 2 more to ₹0.80/page</div>
+              <div class="actions">
+                <a class="btn primary" href="pools.html#phy151">Join pool</a>
+                <a class="btn share" href="https://wa.me/?text=BatchPrint%20demo%3A%20Applied%20Physics%20Lab%20Manual%20%28AS151%29%2C%2056%20pages.%20Join%20the%20campus%20print%20collective%21%20https%3A//github.com/zilshah0043-glitch/WWDN2026B15310265/tree/main/Project" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              </div>
+            </article>
+            <article class="card pool-card abes">
+              <div class="card-top">
+                <span class="tag">AI101</span>
+                <span class="pill amber timer">Sample: 10h 15m left</span>
+              </div>
+              <div class="doc-row">
+                <span class="doc-icon">PDF</span>
+                <div>
+                  <h3>Essentials of AI Revision Guide</h3>
+                  <p class="meta">96 pages · Black &amp; White · Loose sheets</p>
+                </div>
+              </div>
+              <p class="meta">📍 ABES Engineering College · Main Library Gate</p>
+              <div class="price-row">
+                <div>
+                  <div class="strike">₹1.80/page</div>
+                  <div class="price">₹1.80<small>/page</small>
+                  </div>
+                </div>
+                <div class="discount">0% OFF</div>
+              </div>
+              <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="8" aria-valuemax="11">
+                <div class="progress-fill" style="width:72.7%"></div>
+              </div>
+              <div class="progress-text">8/11 students joined · 3 more to ₹1.35/page</div>
+              <div class="actions">
+                <a class="btn primary" href="pools.html#ai101">Join pool</a>
+                <a class="btn share" href="https://wa.me/?text=BatchPrint%20demo%3A%20Essentials%20of%20AI%20Revision%20Guide%20%28AI101%29%2C%2096%20pages.%20Join%20the%20campus%20print%20collective%21%20https%3A//github.com/zilshah0043-glitch/WWDN2026B15310265/tree/main/Project" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              </div>
+            </article>
+            <article class="card pool-card aktu">
+              <div class="card-top">
+                <span class="tag">EL101</span>
+                <span class="pill amber timer">Sample: 16h 30m left</span>
+              </div>
+              <div class="doc-row">
+                <span class="doc-icon">PDF</span>
+                <div>
+                  <h3>Electrical Engineering Diagrams</h3>
+                  <p class="meta">48 pages · Color · Soft cover</p>
+                </div>
+              </div>
+              <p class="meta">📍 AKTU Lucknow · North Hostel Canteen</p>
+              <div class="price-row">
+                <div>
+                  <div class="strike">₹5.00/page</div>
+                  <div class="price">₹2.00<small>/page</small>
+                  </div>
+                </div>
+                <div class="discount">60% OFF</div>
+              </div>
+              <div class="progress" role="progressbar" aria-label="Sample tier progress" aria-valuemin="0" aria-valuenow="82" aria-valuemax="82">
+                <div class="progress-fill" style="width:100.0%"></div>
+              </div>
+              <div class="progress-text">82 students joined · Mega discount unlocked!</div>
+              <div class="actions">
+                <a class="btn primary" href="pools.html#ee101">Join pool</a>
+                <a class="btn share" href="https://wa.me/?text=BatchPrint%20demo%3A%20Electrical%20Engineering%20Diagrams%20%28EL101%29%2C%2048%20pages.%20Join%20the%20campus%20print%20collective%21%20https%3A//github.com/zilshah0043-glitch/WWDN2026B15310265/tree/main/Project" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="section-head">
+          <div>
+            <h2>How it works</h2>
+            <p>Three steps to a cheaper printout.</p>
+          </div>
+        </div>
+        <div class="how">
+          <article class="card">
+            <span class="number">1</span>
+            <strong>Join a pool</strong>
+            <p class="muted">Choose a document and review the price.</p>
+          </article>
+          <article class="card">
+            <span class="number">2</span>
+            <strong>Invite your batch</strong>
+            <p class="muted">More classmates unlock volume discounts.</p>
+          </article>
+          <article class="card">
+            <span class="number">3</span>
+            <strong>Collect your prints</strong>
+            <p class="muted">Pick up your prints at a campus hub.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-inner">
+        <div>
+          <strong>batchprint.</strong>
+          <p>More students. Lower prices. Less waste.</p>
+        </div>
+        <p>Web Designing Workshop · Shahjil Shakeel<br>
+          <span>HTML &amp; CSS prototype · No live payments or printing.</span>
+        </p>
+      </div>
+    </footer>
+  </body>
 </html>
-

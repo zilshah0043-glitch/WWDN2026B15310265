@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="BatchPrint – campus group printing prototype">
+    <title>Start a pool | BatchPrint</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="topbar">
+      <div class="nav-wrap">
+        <a class="brand" href="index.html">
+          <span class="brand-icon" aria-hidden="true">B</span>batch<span>print.</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a class="nav-link " href="index.html">Explore pools</a>
+          <a class="nav-link " href="my-prints.html">My prints</a>
+          <a class="nav-link " href="admin.html">Print shop</a>
+          <a class="nav-link " href="about.html">About</a>
+        </nav>
+        <a class="btn primary nav-cta" href="create.html">+ Start a pool</a>
+      </div>
+    </header>
+    <main id="main">
+      <a class="btn ghost back" href="index.html">‹ Explore pools</a>
+      <div class="page-title">
+        <div>
+          <h1>Start a print pool</h1>
+          <p>Prepare your print order in four steps.</p>
+        </div>
+      </div>
+      <div class="two-col">
+        <section class="panel">
+          <form action="pools.html#cs101">
+            <fieldset>
+              <legend>1. Document details</legend>
+              <div class="upload">
+                <strong>Select a PDF</strong>
+                <small class="muted">Local file chooser only; no upload or page detection.</small>
+                <input type="file" accept=".pdf,application/pdf" aria-label="Choose PDF">
+              </div>
+              <div class="field">
+                <label for="doc">Document title</label>
+                <input id="doc" required placeholder="Data Structures Notes">
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="course">Course code</label>
+                  <input id="course" required placeholder="CS101">
+                </div>
+                <div class="field">
+                  <label for="pages">Number of pages</label>
+                  <input id="pages" type="number" min="1" max="2000" value="120" required>
+                </div>
+              </div>
+              <div class="field">
+                <label for="campus">Campus</label>
+                <select id="campus">
+                  <option>ABES Engineering College</option>
+                  <option>AKTU Lucknow</option>
+                  <option>Delhi University</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="hub">Pickup point</label>
+                <select id="hub">
+                  <option>Main Library Gate</option>
+                  <option>North Hostel Canteen</option>
+                  <option>Student Union Office</option>
+                </select>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>2. Print specifications</legend>
+              <div class="field">
+                <label for="mode">Color mode</label>
+                <select id="mode">
+                  <option>Black &amp; White</option>
+                  <option>Color</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="sides">Paper sides</label>
+                <select id="sides">
+                  <option>Single-sided</option>
+                  <option>Double-sided</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="binding">Binding</label>
+                <select id="binding">
+                  <option>Loose sheets</option>
+                  <option>Staple</option>
+                  <option>Spiral binding</option>
+                  <option>Soft cover</option>
+                </select>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>3. Tiered pricing</legend>
+              <p class="muted">Sample base rate ₹2.00/page. The table shows illustrative volume discounts.</p>
+              <div class="table-wrap">
+                <table>
+                  <caption>Example per-page rates</caption>
+                  <thead>
+                    <tr>
+                      <th>Students</th>
+                      <th>Discount</th>
+                      <th>Rate</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>1–10</td>
+                      <td>0%</td>
+                      <td>₹2.00</td>
+                    </tr>
+                    <tr>
+                      <td>11–30</td>
+                      <td>25%</td>
+                      <td>₹1.50</td>
+                    </tr>
+                    <tr>
+                      <td>31–75</td>
+                      <td>45%</td>
+                      <td>₹1.10</td>
+                    </tr>
+                    <tr>
+                      <td>76+</td>
+                      <td>60%</td>
+                      <td>₹0.80</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>4. Pool deadline</legend>
+              <div class="field">
+                <label for="duration">Pool duration</label>
+                <select id="duration">
+                  <option>6 hours</option>
+                  <option selected>12 hours</option>
+                  <option>24 hours</option>
+                </select>
+              </div>
+              <div class="callout">This form demonstrates the launch workflow. Entries are not saved, uploaded or sent.</div>
+              <button class="btn primary" type="submit">Preview sample pool</button>
+            </fieldset>
+          </form>
+        </section>
+        <aside class="panel">
+          <h2>Example pricing</h2>
+          <p class="muted">120 pages · Black &amp; White</p>
+          <div class="summary-row">
+            <span>Starting rate</span>
+            <strong>₹2.00</strong>
+          </div>
+          <div class="summary-row">
+            <span>Starting total</span>
+            <strong>₹240.00</strong>
+          </div>
+          <div class="callout success">Mega batch rate ₹0.80/page. Sample savings ₹144.00.</div>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="footer-inner">
+        <div>
+          <strong>batchprint.</strong>
+          <p>More students. Lower prices. Less waste.</p>
+        </div>
+        <p>Web Designing Workshop · Shahjil Shakeel<br>
+          <span>HTML &amp; CSS prototype · No live payments or printing.</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

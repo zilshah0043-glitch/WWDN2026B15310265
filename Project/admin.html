@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="BatchPrint – campus group printing prototype">
+    <title>Print shop | BatchPrint</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="topbar">
+      <div class="nav-wrap">
+        <a class="brand" href="index.html">
+          <span class="brand-icon" aria-hidden="true">B</span>batch<span>print.</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a class="nav-link " href="index.html">Explore pools</a>
+          <a class="nav-link " href="my-prints.html">My prints</a>
+          <a class="nav-link active" href="admin.html" aria-current="page">Print shop</a>
+          <a class="nav-link " href="about.html">About</a>
+        </nav>
+        <a class="btn primary nav-cta" href="create.html">+ Start a pool</a>
+      </div>
+    </header>
+    <main id="main">
+      <div class="page-title">
+        <div>
+          <h1>Print shop dashboard</h1>
+          <p>Sample closed orders arranged by print specifications and pickup point.</p>
+        </div>
+        <span class="pill green">Operator demo</span>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-icon">#</div>
+          <div>
+            <strong>3</strong>
+            <span>Closed sample jobs</span>
+          </div>
+        </div>
+        <div class="stat">
+          <div class="stat-icon">P</div>
+          <div>
+            <strong>10,096</strong>
+            <span>Sample printed pages</span>
+          </div>
+        </div>
+        <div class="stat">
+          <div class="stat-icon">✓</div>
+          <div>
+            <strong>1</strong>
+            <span>Ready for pickup</span>
+          </div>
+        </div>
+      </div>
+      <section class="panel">
+        <h2>Closed pools · fulfillment batches</h2>
+        <p class="muted">Change the status in the sample controls. These selections are not stored.</p>
+        <div class="admin-group">
+          <h3>Black &amp; White · Staple · Main Library Gate</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Document</th>
+                  <th>Students</th>
+                  <th>Pages</th>
+                  <th>Campus</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>C++ Lab Practice Workbook</td>
+                  <td>35</td>
+                  <td>2240</td>
+                  <td>ABES Engineering College</td>
+                  <td>
+                    <select aria-label="Status for C++ Lab Practice Workbook">
+                      <option>Pool Open</option>
+                      <option selected>Printing in Progress</option>
+                      <option>Out for Campus Drop</option>
+                      <option>Ready for Pickup</option>
+                    </select>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="admin-group">
+          <h3>Black &amp; White · Spiral · Student Union Office</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Document</th>
+                  <th>Students</th>
+                  <th>Pages</th>
+                  <th>Campus</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Applied Physics Lab Manual</td>
+                  <td>76</td>
+                  <td>4256</td>
+                  <td>ABES Engineering College</td>
+                  <td>
+                    <select aria-label="Status for Applied Physics Lab Manual">
+                      <option>Pool Open</option>
+                      <option>Printing in Progress</option>
+                      <option>Out for Campus Drop</option>
+                      <option selected>Ready for Pickup</option>
+                    </select>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="admin-group">
+          <h3>Color · Soft cover · North Hostel Canteen</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Document</th>
+                  <th>Students</th>
+                  <th>Pages</th>
+                  <th>Campus</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Electrical Engineering Diagrams</td>
+                  <td>75</td>
+                  <td>3600</td>
+                  <td>AKTU Lucknow</td>
+                  <td>
+                    <select aria-label="Status for Electrical Engineering Diagrams">
+                      <option>Pool Open</option>
+                      <option>Printing in Progress</option>
+                      <option selected>Out for Campus Drop</option>
+                      <option>Ready for Pickup</option>
+                    </select>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-inner">
+        <div>
+          <strong>batchprint.</strong>
+          <p>More students. Lower prices. Less waste.</p>
+        </div>
+        <p>Web Designing Workshop · Shahjil Shakeel<br>
+          <span>HTML &amp; CSS prototype · No live payments or printing.</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
